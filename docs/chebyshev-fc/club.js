@@ -109,7 +109,7 @@
     showPhoto(root.querySelector(".roster-source img"), "Team roster");
   });
 
-  const aspectRatios = { huddle: 4 / 5, highlights: 9 / 16, quarterfinal: 404 / 720 };
+  const aspectRatios = { huddle: 4 / 5, highlights: 9 / 16, quarterfinal: 9 / 16 };
   root.querySelectorAll(".clip").forEach(button => {
     const name = button.dataset.movie;
     const heading = button.querySelector(".cname").textContent.trim();

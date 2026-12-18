@@ -65,7 +65,7 @@ total_row <- with(roster, stat_row("Total", sum(GP), sum(MVP), sum(Goals), sum(A
           </span>
         </button>
         <button type="button" class="clip" data-movie="quarterfinal">
-          <img src="chebyshev-fc/quarterfinal.jpg" loading="lazy" alt="A player blows a kiss to the camera as lightning flashes over the 4–2 final score.">
+          <img src="chebyshev-fc/quarterfinal.jpg" loading="lazy" alt="A player blows a kiss above the full-time score, Chebyshev FC 4–2 Persepolis.">
           <span class="clabel">
             <i class="watch" aria-hidden="true"></i>
             <span class="cname">Quarterfinal win</span>
