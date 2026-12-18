@@ -109,7 +109,7 @@
     showPhoto(root.querySelector(".roster-source img"), "Team roster");
   });
 
-  const aspectRatios = { huddle: 4 / 5, highlights: 9 / 16, quarterfinal: 9 / 16 };
+  const aspectRatios = { trailer: 4 / 5, highlights: 9 / 16, quarterfinal: 9 / 16 };
   root.querySelectorAll(".clip").forEach(button => {
     const name = button.dataset.movie;
     const heading = button.querySelector(".cname").textContent.trim();
@@ -120,7 +120,6 @@
       const video = document.createElement("video");
       video.controls = true;
       video.playsInline = true;
-      video.muted = name === "huddle";
       video.setAttribute("aria-label", heading);
       video.style.setProperty("--ratio", aspectRatios[name]);
       video.poster = button.querySelector("img").src;
