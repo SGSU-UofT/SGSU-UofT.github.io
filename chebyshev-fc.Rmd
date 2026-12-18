@@ -50,7 +50,7 @@ total_row <- with(roster, stat_row("Total", sum(GP), sum(MVP), sum(Goals), sum(A
             </svg>
             <span>Season one</span>
             <small>Winter 2026</small>
-            <span class="result">1 win, 5 losses</span>
+            <span class="result">1 win, 4 losses</span>
           </button>
         </div>
         <div aria-live="polite" aria-atomic="true">
@@ -65,7 +65,7 @@ total_row <- with(roster, stat_row("Total", sum(GP), sum(MVP), sum(Goals), sum(A
             <button type="button" class="photo kit-photo" data-photo-title="Winter 2026" aria-label="View the full team photo for Season one">
               <img loading="lazy" class="yellow" src="chebyshev-fc/winter-2026.webp" alt="Seven Chebyshev FC players by the indoor goal in Winter 2026.">
             </button>
-            <p class="copy"><strong>We finished <span class="score">1–5</span>.</strong> The one win was magnificent.</p>
+            <p class="copy"><strong>We finished <span class="score">1–4</span>.</strong> The one win was magnificent.</p>
           </section>
         </div>
       </div>
