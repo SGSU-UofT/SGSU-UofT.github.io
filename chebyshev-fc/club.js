@@ -30,6 +30,18 @@
     });
   });
 
+  const seasonButtons = root.querySelectorAll(".kit-picker button");
+  function selectSeason(selected) {
+    seasonButtons.forEach(button => {
+      const active = button === selected;
+      button.setAttribute("aria-pressed", String(active));
+      document.getElementById(button.getAttribute("aria-controls")).hidden = !active;
+    });
+  }
+  seasonButtons.forEach(button => {
+    button.addEventListener("click", () => selectSeason(button));
+  });
+
   const zoomSign = root.querySelector(".zoomSign");
   zoomSign.addEventListener("click", () => {
     const zoomed = zoomSign.closest(".supporters").classList.toggle("closeup");
@@ -101,9 +113,8 @@
     show(label, photo);
   }
 
-  const photoLabels = ["Chebyshev FC and our supporters", "Our supporters", "Furkan Danisman"];
-  root.querySelectorAll(".photo").forEach((button, index) => {
-    button.addEventListener("click", () => showPhoto(button.querySelector("img"), photoLabels[index]));
+  root.querySelectorAll(".photo").forEach(button => {
+    button.addEventListener("click", () => showPhoto(button.querySelector("img"), button.dataset.photoTitle));
   });
   root.querySelector(".showcard").addEventListener("click", () => {
     showPhoto(root.querySelector(".roster-source img"), "Team roster");

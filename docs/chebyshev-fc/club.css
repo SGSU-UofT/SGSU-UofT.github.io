@@ -99,17 +99,6 @@ body d-article, body .d-article { padding: 0; border: 0; }
   cursor: zoom-in;
   overflow: hidden;
 }
-#doss-fc .hero {
-  width: 94%;
-  max-width: 876px;
-  margin: auto;
-}
-#doss-fc .hero img {
-  width: 100%;
-  aspect-ratio: 2.20;
-  object-fit: cover;
-  object-position: 50% 99%;
-}
 #doss-fc .invite {
   text-align: center;
   font-size: 15px;
@@ -147,6 +136,72 @@ body d-article, body .d-article { padding: 0; border: 0; }
   color: var(--blue);
 }
 #doss-fc .year { font: 600 13px/1.4 var(--sans); color: var(--muted); }
+
+/* The kit buttons sit beside the photos on wide screens and above them on phones. */
+#doss-fc .kit-sheet {
+  --kit-rule: #bdcbd8;
+  container: kitstory / inline-size;
+}
+#doss-fc .kit-title {
+  font-size: clamp(22px,4cqw,30px);
+  letter-spacing: -.03em;
+  line-height: 1.3;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 11px;
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+#doss-fc .kit-grid {
+  display: grid;
+  grid-template-columns: 25% minmax(0,1fr);
+  gap: 18px;
+  align-items: start;
+  font-size: clamp(14px,2.12cqw,16px);
+  line-height: 1.56;
+}
+#doss-fc .kit-picker { display: flex; flex-direction: column; }
+#doss-fc .kit-picker button {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  font: 600 clamp(14px,2.18cqw,16px)/1.32 var(--sans);
+  padding: 14px 2px;
+  text-align: center;
+  color: var(--blue);
+  border: 1px solid var(--kit-rule);
+}
+#doss-fc .kit-picker button + button { border-top: 0; }
+#doss-fc .kit-picker button[aria-pressed="true"] {
+  background: #f1f5fa;
+  box-shadow: inset 3px 0 var(--blue);
+}
+#doss-fc .kit-picker button:hover { background: #e5eef6; }
+#doss-fc .kit-picker svg { width: 42px; height: 42px; margin-bottom: 4px; }
+#doss-fc .kit-picker small { color: var(--muted); font: 400 13px/1.32 var(--sans); }
+#doss-fc .kit-picker .result { font-size: 13px; margin-top: 3px; }
+#doss-fc .kit-photo { aspect-ratio: 1.6; background: #102a45; }
+#doss-fc .kit-photo img { height: 100%; object-fit: cover; }
+#doss-fc .kit-photo .yellow { object-position: 50% 66%; }
+#doss-fc .kit-photo .navy { object-position: 50% 94%; }
+#doss-fc .kit-grid .copy { margin-top: 13px; text-wrap: pretty; }
+#doss-fc .kit-grid .copy + .copy { margin-top: 6px; }
+#doss-fc .kit-grid strong { color: var(--blue); font-weight: 700; }
+#doss-fc .kit-grid .score { white-space: nowrap; }
+#doss-fc .roster-intro { margin-bottom: 15px; }
+
+@container kitstory (max-width:565px) {
+  #doss-fc .kit-grid { display: block; }
+  #doss-fc .kit-title { margin-bottom: 15px; }
+  #doss-fc .kit-picker { flex-direction: row; margin-bottom: 14px; }
+  #doss-fc .kit-picker button { gap: 2px; padding: 11px 3px; }
+  #doss-fc .kit-picker button + button { border-top: 1px solid var(--kit-rule); border-left: 0; }
+  #doss-fc .kit-picker button[aria-pressed="true"] { box-shadow: inset 0 -3px var(--blue); }
+  #doss-fc .kit-picker svg { width: 36px; height: 36px; }
+  #doss-fc .kit-photo { aspect-ratio: 1.52; }
+}
 
 /* Match the heights of the 4:5 huddle and the two portrait videos. */
 #doss-fc .films {
@@ -363,8 +418,6 @@ body d-article, body .d-article { padding: 0; border: 0; }
 
 @container team (max-width:650px) {
   #doss-fc .story { width: 91%; font-size: 15px; }
-  #doss-fc .hero { width: 100%; }
-  #doss-fc .hero img { aspect-ratio: 2.06; object-position: 50% 96%; }
   #doss-fc .sectionTitle { margin-top: 24px; padding-bottom: 6px; }
   #doss-fc .films {
     grid-template-columns: 1fr 1fr;
