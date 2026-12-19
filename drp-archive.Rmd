@@ -1,0 +1,69 @@
+---
+title: "Projects from past editions"
+---
+
+`r knitr::asis_output(paste(readLines("drp-style.html"), collapse = "\n"))`
+
+<div class="drp">
+
+<a href="drp.html">← Back to the Statistics Directed Reading Program</a>
+<h2 id="projects-for-the-2026-session">Winter 2026</h2>
+<details class="type2"><summary>Topics in Optimal Transport</summary>
+<div class="content"><p>The transportation problem can be straightforwardly posed as how to optimally move a mass from one area to another. But, this simple question has important applications in economics and, of particular interest to me, generative models in machine learning. My objective to read through the foundations of optimal transport (OT) using the standard textbook "Topics in Optimal Transportation" by Villani, before proceeding (if time permits) to papers that apply this in the context of machine learning.
+</p><p class="highlight">Mentor: [KC Tsiolis](https://kctsiolis.github.io/). Suggested prerequisites: strong probability skills and ideally some knowledge of measure theory.</p></div></details>
+
+<details class="type2"><summary>Concentration Inequalities: A Nonasymptotic Theory of Independence</summary>
+<div class="content"><p>The study of random fluctuations can be made explicit by constructing bounds on the probability that some function differs from its mean by more than a certain amount. If a function of many independent random variables does not depend too much on any of the specific variables then it is concentrated in the sense that, with high probability, it is close to its expected value. This way of thinking has been extremely influential in areas such as statistics, machine learning, learning theory, statistical mechanics or information theory.</p><p class="highlight">Mentor: [Luis Sierra](https://luis-sierra-muntane.github.io/). Suggested prerequisites: strong knowledge of probability.</p></div></details>
+
+<details class="type2"><summary>How is the admissibility of an estimator related to recurrent diffusions?</summary>
+<div class="content"><p>Admissibility is a desirable property when constructing an estimator for a random quantity. [This paper](https://www.jstor.org/stable/2240236) by Brown shows how questions about admissibility can be translated into questions about diffusions and solving certain boundary value problems from differential equations. Interestingly, some of these mathematical problems turn out to have no solution, and this impossibility reflects situations in statistics where no uniformly best estimator exists. Our goal is to understand how this works and explore deep links between decision theory, probability, and analysis, showing how the structure of random motion can help explain when good estimators do (or don't) exist.</p><p class="highlight">Mentor: [Luis Sierra](https://luis-sierra-muntane.github.io/). Suggested prerequisites: strong analysis skills and some exposure to combinatorics. In particular, knowledge of Markov chains is a big plus.</p></div></details>
+
+<details class="type2"><summary>Causal Effect Identification & Estimation</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Yaqi Shi](https://www.linkedin.com/in/selina-yaqi-shi/?originalSubdomain=ca). Suggested prerequisites: basic linear regression, probability, and STA314 would be preferred.</p></div></details>
+
+<details class="type2"><summary>Quantifying uncertainty with Conformal Prediction</summary>
+<div class="content"><p>How good are your predictive models? Conformal prediction (CP) is a modern predictive inference tool for high-stakes prediction problems like tumor segmentation and election polling. It has garnered significant interest in the statistics and machine learning communities for its finite sample distribution-free guarantees. In this DRP, we will read the core papers in the area and then branch into advanced subtopics tailored to the student’s interests.</p><p class="highlight">Mentor: [Leo Watson](https://leo-watson.github.io/). Suggested prerequisites: Working knowledge of probability (STA347 equivalent), Bayesian statistics (STA365 equivalent).</p></div></details>
+
+<details class="type2"><summary>Analysis of algorithms in Statistics</summary>
+<div class="content"><p>Modern statistics runs on matrix decompositions the same way modern cities run on electricity: quietly, constantly, and absolutely everywhere. Whether you're fitting regressions, running PCA, exploring latent structure, or stabilizing ill-conditioned problems, you're depending on a handful of numerical algorithms that do the real heavy lifting: QR, SVD, eigendecompositions, Cholesky, and their friends. Let's look at how these algorithms actually work and why they’re the trustworthy backbone of statistical computation, addressing current limitations and opportunities for our own contributions.</p><p class="highlight">Mentor: [Luis Sierra](https://luis-sierra-muntane.github.io/). Suggested prerequisites: interest in coding and comfort with linear algebra.</p></div></details>
+
+<details class="type2"><summary>Mean-field analysis of neural network training dynamics</summary>
+<div class="content"><p>In spite of their tremendous success in practice, neural networks remain in many ways a black box whose evolution over the course of training is poorly understood. One attempt to (partially) remedy this is to study networks in the limit of infinite parameters and infinite training time. These "mean-field dynamics" have given a new perspective on neural network training — one that leverages ideas from the study of interacting particle systems in physics. For some representative papers, see https://arxiv.org/abs/1805.01053, https://arxiv.org/abs/1808.09372, https://arxiv.org/pdf/1804.06561, and https://arxiv.org/pdf/1805.09545.</p><p class="highlight">Mentor: [KC Tsiolis](https://kctsiolis.github.io/). Suggested prerequisites: analysis, probability, and an introductory Machine Learning course (e.g. STA314).</p></div></details>
+
+<details class="type2"><summary>Theory of feature learning in neural networks</summary>
+<div class="content"><p>Neural networks set themselves apart from other machine learning methods through their ability to learn useful representations (features) of high-dimensional data. How can we mathematically prove the emergence of these features in neural network training? How can we show a strict separation between those models that learn representations (the "feature learning regime") and to those that don't (the "lazy regime")? Representative papers include https://arxiv.org/pdf/2011.14522, https://arxiv.org/pdf/1812.07956, https://arxiv.org/abs/1906.08899, and https://arxiv.org/pdf/2205.01445.</p><p class="highlight">Mentor: [KC Tsiolis](https://kctsiolis.github.io/). Suggested prerequisites: analysis, probability, and an introductory Machine Learning course (e.g. STA314).</p></div></details>
+
+<details class="type2"><summary>Free Probability to understand random matrices</summary>
+<div class="content"><p>Analyzing random matrices has become a fundamental problem in modern statistics. Many complicated properties of large random matrices become simpler when viewed through the lens of “freeness”, a concept that plays a role similar to independence in classical probability, but that requires a redefinition of probability spaces. By studying free convolution, limit theorems, and connections to eigenvalue distributions, the project shows how free probability provides clear explanations for phenomena like the semicircle law and universality. We will be exploring free probability as a powerful modern tool for understanding the behavior of large random matrices, offering an accessible pathway from standard probability ideas to advanced techniques used in random matrix theory, operator algebras, and modern mathematical physics.</p><p class="highlight">Mentor: [Luis Sierra](https://luis-sierra-muntane.github.io/). Suggested prerequisites: strong analysis and probability skills and a confident command of linear algebra.</p></div></details>
+
+<details class="type2"><summary>Inverse Problems and Data Assimilation: A Machine Learning Approach</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Yichen Ji](https://user-jiyichen.github.io/). Suggested prerequisites: probability (STA257), linear algebra (MAT223/224), multivariable calculus (MAT237), matrix calculus; basic familiarity with optimization and machine learning concepts is a plus.</p></div></details>
+
+<details class="type2"><summary>Topics in Experimental Design</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Huanlin Mao](https://www.linkedin.com/in/hlmao0919/?originalSubdomain=ca). Suggested prerequisites: analysis, probability, and introductory statistical decision theory.</p></div></details>
+
+<details class="type2"><summary>Statistical Rethinking: A Bayesian Course with Examples in R and Stan</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Yichen Ji](https://user-jiyichen.github.io/). Suggested prerequisites: intro probability (STA237/257), linear regression (STA302); basic Bayesian stats (STA365) or computational stats (STA410) is not required but a plus.</p></div></details>
+
+<details class="type2"><summary>Empirical Bayes: From Herbert Robbins to Modern Theory and Applications</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Yichen Ji](https://user-jiyichen.github.io/). Suggested prerequisites: rigorous probability and statistics (STA347&STA355); mathematical statistics (STA452) is a plus.</p></div></details>
+
+<details class="type2"><summary>Current topics in Actuarial Science</summary>
+<div class="content"><p>Students will read about current research areas in actuarial science, which can include theoretical topics such as optimal (re)insurance or applied topics like fraud detection. Depending on the students' background, they will gain some practical experiences in implementation or study potential extensions.</p><p class="highlight">Mentor: [PH Chan](https://ph-chan.github.io/). Suggested prerequisites: (ACT348 or ACT351) with (STA314 or equivalent) or (MAT257 or equivalent) or (STA257 and STA261).</p></div></details>
+
+<details class="type2"><summary>Flow Matching Guide to Code</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Yichen Ji](https://user-jiyichen.github.io/). Suggested prerequisites: ODEs (MAT244), probability (STA257), PyTorch, familiarity with deep learning (STA414/CSC413).</p></div></details>
+
+<details class="type2"><summary>Diffusion Models: A Comprehensive Survey of Methods and Applications</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Yichen Ji](https://user-jiyichen.github.io/). Suggested prerequisites: probability (STA257), multivariate calculus (MAT237), optimization, familiarity with stochastic process and/or deep learning (STA414/CSC413); generative modeling (flows and VAEs) is a plus.</p></div></details>
+
+<details class="type2"><summary>Dimensionality reduction</summary>
+<div class="content"><p>This project will be focused on classic dimensionality reduction techniques such as PCA, CCA, ICA and their variants.</p><p class="highlight">Mentor: [Arian Hashemzadeh](https://arian-hashemzadeh.github.io/). Suggested prerequisites: STA220 and STA257 (or similar) and knowledge of linear algebra.</p></div></details>
+
+<details class="type2"><summary>Topics in Causal Discovery</summary>
+<div class="content"><p>This project will involve an overview of the constraint-based and score-based causal discovery methods and their challenges.</p><p class="highlight">Mentor: [Arian Hashemzadeh](https://arian-hashemzadeh.github.io/). Suggested prerequisites: STA257 or similar, knowledge of linear algebra and introductory knowledge of graph theory.</p></div></details>
+
+<details class="type2"><summary>Statistical Mechanics models for Machine Learning</summary>
+<div class="content"><p></p><p class="highlight">Mentor: [Alex Valencia](https://www.linkedin.com/in/alexandervalencia-s/?originalSubdomain=ca). Suggested prerequisites: analysis and probability, with some knowledge of statistical/machine learning.</p></div></details>
+
+</div>
