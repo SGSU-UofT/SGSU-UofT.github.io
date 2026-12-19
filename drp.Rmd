@@ -9,7 +9,7 @@ title: "Statistics Directed Reading Program"
 <p class="term">University of Toronto</p>
 <p>Explore a topic in statistics with a graduate mentor at the University of Toronto. The Directed Reading Program pairs undergraduate students with mentors in the Department of Statistical Sciences for a winter term of independent reading and research.</p>
 <h2 id="projects">Winter 2027 projects</h2>
-<p>Project descriptions and application details will be posted here.</p>
+<p><strong>Applications for 2027 are now open! [Apply here](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSENfSjMT__mNPhCk0kwaLI1BUM01ERklLV1dVRkE3SjZRSUNDN1UxN0dDOC4u)</strong></p>
 <details class="type2 current">
 <summary>Project 1 <span class="mentor">Luis Sierra Muntané</span></summary>
 <div class="content"><p>Project description coming soon.</p></div>
@@ -70,7 +70,5 @@ Being transparent and accurate when applying to jobs/academic positions is very 
 
 #### Contact
 luis.sierra[at]mail[dot]utoronto[dot]ca
-
-kc.tsiolis[at]mail[dot]utoronto[dot]ca
 
 </div>
