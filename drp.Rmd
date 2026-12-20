@@ -11,24 +11,48 @@ title: "Statistics Directed Reading Program"
 <h2 id="projects">Winter 2027 projects</h2>
 <p><strong>Applications for 2027 are now open! [Apply here](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSENfSjMT__mNPhCk0kwaLI1BUM01ERklLV1dVRkE3SjZRSUNDN1UxN0dDOC4u)</strong></p>
 <details class="type2 current">
-<summary>Project 1 <span class="mentor">Luis Sierra Muntané</span></summary>
-<div class="content"><p>Project description coming soon.</p></div>
+<summary>Statistical Approaches to AI Safety <span class="mentor">Luis Sierra Muntané</span></summary>
+<div class="content">
+<p>Mechanistic interpretability has changed how researchers talk about neural networks. Instead of treating a language model purely as a black box evaluated by input–output benchmarks, circuit analysis tries to locate the internal subgraphs (attention heads, MLP neurons, and sparse autoencoder features) responsible for specific behaviors.</p>
+<p>In this undergraduate project, strong statistics students will use statistical inference to audit internal circuits in open-weight language models. Starting from <a href="https://transformer-circuits.pub/2025/attribution-graphs/methods.html"><em>Circuit Tracing: Revealing Computational Graphs in Language Models</em></a>, we will treat extracted subgraphs and edge weights as noisy estimates. We will develop and apply statistical techniques to predict whether a model will refuse a dangerous request, comply with a jailbreak, or lapse into sycophancy under pressure.</p>
+<p class="highlight"><strong>Suggested prerequisites:</strong> Strong knowledge of Python and statistical theory. Ideally, students will have taken a course in multivariate or high-dimensional statistics.</p>
+</div>
 </details>
 <details class="type2 current">
-<summary>Project 2 <span class="mentor">Luis Sierra Muntané</span></summary>
-<div class="content"><p>Project description coming soon.</p></div>
+<summary>Beyond PCA: Mapping the Fragmented Landscape of Dimensionality Reduction <span class="mentor">Luis Sierra Muntané</span></summary>
+<div class="content">
+<p>Different dimensionality reduction methods optimize very different goals, such as preserving distances, separating classes, tracking dynamics, or isolating concepts. In this undergraduate project, we will investigate <em>why</em> the field has fragmented into so many competing techniques rather than one canonical reduction.</p>
+<p>We will explore classical sufficiency, spectral and temporal embeddings, and Laplacian and dictionary-based methods, including sparse autoencoders and condensation-style ideas. We will compare what each method assumes, where their representations agree or diverge, and when a unified framing is possible versus fundamentally impossible.</p>
+<p class="highlight"><strong>Suggested prerequisites:</strong> Knowledge of Python, linear algebra, geometry, and multivariate statistical theory. Ideally, students will have taken STA437 or a similar course.</p>
+</div>
 </details>
 <details class="type2 current">
 <summary>Project 3 <span class="mentor">Luis Sierra Muntané</span></summary>
 <div class="content"><p>Project description coming soon.</p></div>
 </details>
 <details class="type2 current">
-<summary>Project 4 <span class="mentor">Yichen Ji</span></summary>
-<div class="content"><p>Project description coming soon.</p></div>
+<summary>Neural Simulation-Based Inference using Diffusion Models. <span class="mentor">Yichen Ji</span></summary>
+<div class="content">
+<p>This project explores how diffusion models can be used to perform approximate Bayesian inference when the likelihood is intractable but simulation is feasible. Potential research directions include improving computational efficiency and investigating robustness to model misspecification.</p>
+<p>You will experiment with different simulations in Python. Ideally, we will work together toward a conference paper.</p>
+<p class="highlight"><strong>Prerequisites:</strong> Familiarity with Bayesian statistics and diffusion models, and proficiency in Python.</p>
+</div>
 </details>
 <details class="type2 current">
-<summary>Project 5 <span class="mentor">Ichiro Hashimoto</span></summary>
-<div class="content"><p>Project description coming soon.</p></div>
+<summary>Mathematical Foundation of First-Order Optimization <span class="mentor">Ichiro Hashimoto</span></summary>
+<div class="content">
+<p>Optimization plays a fundamental role in modern statistics and machine learning, from classical regression to training deep neural networks. This reading program explores the mathematical foundations of first-order optimization methods, with particular emphasis on convex analysis, duality, and the geometry underlying optimization algorithms.</p>
+<p>Using <em>First-Order Methods in Optimization</em> by Amir Beck as our primary reference, we will study selected topics in convex analysis, subgradients, conjugate functions, and first-order methods such as gradient descent and mirror descent. The focus will be on developing mathematical understanding through rigorous analysis and proofs.</p>
+<p class="highlight"><strong>Suggested prerequisites:</strong> Linear algebra, multivariable calculus, and strong familiarity with mathematical proofs. Prior knowledge of optimization is not required.</p>
+</div>
+</details>
+<details class="type2 current">
+<summary>Mathematical Foundations of Nonsmooth Optimization <span class="mentor">Ichiro Hashimoto</span></summary>
+<div class="content">
+<p>Many optimization problems arising in modern statistics and machine learning involve functions that are not everywhere differentiable, such as those associated with sparsity-inducing regularization and ReLU neural networks. This reading program explores the mathematical foundations of nonsmooth analysis and its applications to optimization, with particular emphasis on how classical notions of differentiation and optimality can be extended beyond smooth functions.</p>
+<p>Using <em>Optimization and Nonsmooth Analysis</em> by Frank H. Clarke as our primary reference, we will study selected topics in generalized directional derivatives, generalized gradients, subdifferential calculus, and nonsmooth optimality conditions. The focus will be on developing mathematical understanding through rigorous analysis and proofs.</p>
+<p class="highlight"><strong>Suggested prerequisites:</strong> A strong background in real analysis and familiarity with basic functional analysis, particularly Banach spaces, dual spaces, and continuous linear functionals. Students should be comfortable reading and constructing rigorous mathematical proofs. Prior knowledge of convex analysis is helpful but not required.</p>
+</div>
 </details>
 <a class="archive" href="drp-archive.html">Projects from past editions →</a>
 <h2 id="faq">Frequently asked questions</h2>
